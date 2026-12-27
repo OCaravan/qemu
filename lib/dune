@@ -1,0 +1,4 @@
+(library
+ (name caravan_qemu)
+ (public_name caravan-qemu)
+ (libraries caravan-io))

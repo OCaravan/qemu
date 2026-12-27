@@ -1,0 +1,16 @@
+(lang dune 3.18)
+(name caravan-qemu)
+(version 0.1)
+(generate_opam_files true)
+(license MIT)
+(authors "Benjamin Somers <benjamin.somers@resel.fr>")
+(maintainers "Benjamin Somers <benjamin.somers@resel.fr>")
+(homepage "https://github.com/OCaravan/qemu")
+(source (github "OCaravan/qemu"))
+(bug_reports "https://github.com/OCaravan/qemu/issues")
+
+(package
+ (name caravan-qemu)
+ (synopsis "Low-level communication with QEMU devices for MirageOS")
+ (description "This package implements low-level QEMU device communication primitives for MirageOS")
+ (maintenance_intent "(latest)"))
